@@ -6,4 +6,3 @@ Az Obsidian elérhető Windows-on és Linux-on is!
 (Linux-ra azt ajánlom hogy ha van a használt disztribúciójának alkalmazásboltja, akkor onnan próbálja meg letölteni)
 
 Miután letelepítetted az Obsidian-t, nyissad meg az "*TutorialContent-OpenWithObsidian*" nevezetű mappát az Obsidian-nal
-# Microsoft-Java-Tutorial
