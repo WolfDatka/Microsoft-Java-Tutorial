@@ -1,0 +1,12 @@
+## Hozzáférési módosítók
+Ezekkel lehet, mint a névből is következtethető, kontrollálni hogy hogyan lehet hozzáférni az [[#Osztály]]ok/[[#Obijektum]]ok [[#Tag]]jaihoz
+
+| Kolcsszó             | Mit csinál                                                                                                                                                                                                                       |
+| -------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `public`             | Minenhonnan hozzáférhető                                                                                                                                                                                                         |
+| `private`            | Csak is ugyan abból az [[#Osztály]]ból lehet hozzáférni                                                                                                                                                                          |
+| `protected`          | Csak is ugyan abból az [[#Osztály]]ból és örökölt [[#Osztály]]okból lehet hozzáférni                                                                                                                                             |
+| `internal`           | Csak is ugyan abban az *assembly*-ben lehet hozzáférni. Ezt kicsit nehezebb elmagyarázni pontosan, de ezt ritkán használjuk, úgyhogy elég úgy elképzelned hogy ugyan abban az `.exe`, `.dll` vagy `.so` állományban hozzáférhető |
+| `protected internal` | Csak is ugyan abban az *assembly*-ben lehet hozzáférni vagy abból készült [[#Osztály]]okból, még másik *assembly*-kből is                                                                                                        |
+| `private protected`  | Csak is ugyan abból az [[#Osztály]]ból lehet hozzáférni vagy abból készült [[#Osztály]]okból, de csak ugyan abban az *assembly*-ben                                                                                              |
+- Ezeket jó átolvasni hogy megmaradjanak hogy vannak ilyenek, de csak az első 3 a legfontosabb és azért legyen elöl az `internal` is mert ki tudja, lehet hogy kellhet. A többi azt már tényleg nagyon ritkán használják csak
